@@ -114,8 +114,8 @@
   "ligue": "Premier League"
  },
  "Coventry": {
-  "mp": 12,
-  "gf": 13,
+  "mp": 13,
+  "gf": 15,
   "ga": 24,
   "ligue": "Premier League"
  },
@@ -132,9 +132,9 @@
   "ligue": "Premier League"
  },
  "Ipswich": {
-  "mp": 12,
+  "mp": 13,
   "gf": 17,
-  "ga": 24,
+  "ga": 26,
   "ligue": "Premier League"
  },
  "Sunderland": {
@@ -234,7 +234,7 @@
   "ligue": "Liga"
  },
  "Getafe": {
-  "mp": 13,
+  "mp": 14,
   "gf": 8,
   "ga": 21,
   "ligue": "Liga"
@@ -264,7 +264,7 @@
   "ligue": "Liga"
  },
  "Espanyol": {
-  "mp": 13,
+  "mp": 14,
   "gf": 14,
   "ga": 14,
   "ligue": "Liga"
@@ -390,9 +390,9 @@
   "ligue": "Serie A"
  },
  "Cagliari": {
-  "mp": 12,
+  "mp": 13,
   "gf": 10,
-  "ga": 17,
+  "ga": 18,
   "ligue": "Serie A"
  },
  "Frosinone": {
@@ -414,15 +414,15 @@
   "ligue": "Serie A"
  },
  "Lecce": {
-  "mp": 12,
-  "gf": 12,
-  "ga": 25,
+  "mp": 13,
+  "gf": 13,
+  "ga": 27,
   "ligue": "Serie A"
  },
  "Atalanta": {
-  "mp": 12,
-  "gf": 21,
-  "ga": 24,
+  "mp": 13,
+  "gf": 23,
+  "ga": 25,
   "ligue": "Serie A"
  },
  "Sassuolo": {
@@ -438,8 +438,8 @@
   "ligue": "Serie A"
  },
  "Milan": {
-  "mp": 12,
-  "gf": 28,
+  "mp": 13,
+  "gf": 29,
   "ga": 14,
   "ligue": "Serie A"
  },
@@ -690,9 +690,9 @@
   "ligue": "Primeira Liga"
  },
  "Famalicão": {
-  "mp": 11,
+  "mp": 12,
   "gf": 15,
-  "ga": 14,
+  "ga": 18,
   "ligue": "Primeira Liga"
  },
  "Marítimo": {
@@ -702,9 +702,9 @@
   "ligue": "Primeira Liga"
  },
  "Casa Pia": {
-  "mp": 11,
-  "gf": 6,
-  "ga": 20,
+  "mp": 12,
+  "gf": 7,
+  "ga": 21,
   "ligue": "Primeira Liga"
  },
  "Vitória": {
@@ -750,9 +750,9 @@
   "ligue": "Primeira Liga"
  },
  "Braga": {
-  "mp": 11,
-  "gf": 13,
-  "ga": 11,
+  "mp": 12,
+  "gf": 14,
+  "ga": 12,
   "ligue": "Primeira Liga"
  },
  "Gil Vicente": {
@@ -768,8 +768,8 @@
   "ligue": "Primeira Liga"
  },
  "SL Benfica": {
-  "mp": 11,
-  "gf": 30,
+  "mp": 12,
+  "gf": 34,
   "ga": 10,
   "ligue": "Primeira Liga"
  },
