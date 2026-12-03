@@ -108,9 +108,9 @@
   "ligue": "Ligue 1"
  },
  "Arsenal": {
-  "mp": 12,
-  "gf": 19,
-  "ga": 9,
+  "mp": 13,
+  "gf": 20,
+  "ga": 10,
   "ligue": "Premier League"
  },
  "Coventry": {
@@ -120,15 +120,15 @@
   "ligue": "Premier League"
  },
  "Hull City": {
-  "mp": 12,
-  "gf": 16,
-  "ga": 13,
+  "mp": 13,
+  "gf": 17,
+  "ga": 14,
   "ligue": "Premier League"
  },
  "Manchester United": {
-  "mp": 12,
-  "gf": 14,
-  "ga": 27,
+  "mp": 13,
+  "gf": 15,
+  "ga": 29,
   "ligue": "Premier League"
  },
  "Ipswich": {
@@ -138,39 +138,39 @@
   "ligue": "Premier League"
  },
  "Sunderland": {
-  "mp": 12,
-  "gf": 8,
-  "ga": 19,
+  "mp": 13,
+  "gf": 9,
+  "ga": 21,
   "ligue": "Premier League"
  },
  "Nottingham Forest": {
-  "mp": 12,
-  "gf": 12,
-  "ga": 17,
+  "mp": 13,
+  "gf": 13,
+  "ga": 18,
   "ligue": "Premier League"
  },
  "Leeds": {
-  "mp": 12,
+  "mp": 13,
   "gf": 17,
-  "ga": 9,
+  "ga": 11,
   "ligue": "Premier League"
  },
  "Everton": {
-  "mp": 12,
-  "gf": 13,
-  "ga": 15,
+  "mp": 13,
+  "gf": 14,
+  "ga": 17,
   "ligue": "Premier League"
  },
  "Crystal Palace": {
-  "mp": 12,
-  "gf": 14,
-  "ga": 30,
+  "mp": 13,
+  "gf": 15,
+  "ga": 32,
   "ligue": "Premier League"
  },
  "Brentford": {
-  "mp": 12,
-  "gf": 24,
-  "ga": 11,
+  "mp": 13,
+  "gf": 25,
+  "ga": 12,
   "ligue": "Premier League"
  },
  "Tottenham": {
@@ -180,39 +180,39 @@
   "ligue": "Premier League"
  },
  "Manchester City": {
-  "mp": 12,
-  "gf": 24,
+  "mp": 13,
+  "gf": 26,
   "ga": 16,
   "ligue": "Premier League"
  },
  "Bournemouth": {
-  "mp": 12,
+  "mp": 13,
   "gf": 20,
   "ga": 15,
   "ligue": "Premier League"
  },
  "Brighton": {
-  "mp": 12,
+  "mp": 13,
   "gf": 26,
   "ga": 10,
   "ligue": "Premier League"
  },
  "Aston Villa": {
-  "mp": 12,
-  "gf": 16,
-  "ga": 19,
+  "mp": 13,
+  "gf": 18,
+  "ga": 20,
   "ligue": "Premier League"
  },
  "Newcastle": {
-  "mp": 12,
-  "gf": 16,
-  "ga": 18,
+  "mp": 13,
+  "gf": 18,
+  "ga": 19,
   "ligue": "Premier League"
  },
  "Liverpool": {
-  "mp": 14,
-  "gf": 20,
-  "ga": 13,
+  "mp": 15,
+  "gf": 22,
+  "ga": 14,
   "ligue": "Premier League"
  },
  "Fulham": {
@@ -222,9 +222,9 @@
   "ligue": "Premier League"
  },
  "Chelsea": {
-  "mp": 12,
-  "gf": 22,
-  "ga": 23,
+  "mp": 13,
+  "gf": 24,
+  "ga": 24,
   "ligue": "Premier League"
  },
  "Alaves": {
@@ -288,9 +288,9 @@
   "ligue": "Liga"
  },
  "Atletico Madrid": {
-  "mp": 14,
-  "gf": 29,
-  "ga": 12,
+  "mp": 15,
+  "gf": 30,
+  "ga": 14,
   "ligue": "Liga"
  },
  "Malaga": {
@@ -306,9 +306,9 @@
   "ligue": "Liga"
  },
  "Real Sociedad": {
-  "mp": 14,
+  "mp": 15,
   "gf": 25,
-  "ga": 27,
+  "ga": 31,
   "ligue": "Liga"
  },
  "Athletic Bilbao": {
@@ -330,15 +330,15 @@
   "ligue": "Liga"
  },
  "Real Madrid": {
-  "mp": 14,
-  "gf": 34,
+  "mp": 15,
+  "gf": 38,
   "ga": 13,
   "ligue": "Liga"
  },
  "Barcelone": {
-  "mp": 24,
-  "gf": 66,
-  "ga": 34,
+  "mp": 25,
+  "gf": 68,
+  "ga": 35,
   "ligue": "Liga"
  },
  "Osasuna": {

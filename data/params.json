@@ -1,5 +1,5 @@
 {
- "avantage_terrain": 1.1408,
+ "avantage_terrain": 1.1587,
  "rho": -0.02,
  "kelly": 0.25,
  "bankroll": 50,
@@ -8,7 +8,7 @@
  "poids_h2h": 0.08,
  "poids_forme": 0.25,
  "divergence_max": 1.25,
- "correctif_buts": 1.0503,
+ "correctif_buts": 1.0259,
  "poids_marche": 0.5,
  "proba_min_selection": 0.7,
  "edge_min_selection": 0.02,
@@ -321,6 +321,12 @@
    "n": 889,
    "correctif_buts": 1.0503,
    "avantage_terrain": 1.1408
+  },
+  {
+   "date": "2026-12-03",
+   "n": 909,
+   "correctif_buts": 1.0259,
+   "avantage_terrain": 1.1587
   }
  ]
 }
