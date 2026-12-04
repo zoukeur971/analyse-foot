@@ -2,14 +2,6 @@
  {
   "saison": "",
   "comp": "Liga",
-  "dom": "Osasuna",
-  "ext": "Levante",
-  "bd": 0,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Liga",
   "dom": "Malaga",
   "ext": "Deportivo La Corogne",
   "bd": 1,
@@ -9598,5 +9590,13 @@
   "ext": "Vitória",
   "bd": 3,
   "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Tottenham",
+  "ext": "Fulham",
+  "bd": 1,
+  "be": 1
  }
 ]

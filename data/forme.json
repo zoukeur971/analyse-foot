@@ -174,9 +174,9 @@
   "ligue": "Premier League"
  },
  "Tottenham": {
-  "mp": 12,
-  "gf": 14,
-  "ga": 11,
+  "mp": 13,
+  "gf": 15,
+  "ga": 12,
   "ligue": "Premier League"
  },
  "Manchester City": {
@@ -216,9 +216,9 @@
   "ligue": "Premier League"
  },
  "Fulham": {
-  "mp": 12,
-  "gf": 12,
-  "ga": 15,
+  "mp": 13,
+  "gf": 13,
+  "ga": 16,
   "ligue": "Premier League"
  },
  "Chelsea": {
@@ -708,9 +708,9 @@
   "ligue": "Primeira Liga"
  },
  "Vitória": {
-  "mp": 49,
+  "mp": 50,
   "gf": 56,
-  "ga": 70,
+  "ga": 73,
   "ligue": "Primeira Liga"
  },
  "Arouca": {
@@ -936,117 +936,117 @@
   "ligue": "Championship"
  },
  "Mineiro": {
-  "mp": 37,
-  "gf": 45,
-  "ga": 43,
+  "mp": 38,
+  "gf": 46,
+  "ga": 45,
   "ligue": "Brasileirao"
  },
  "Palmeiras": {
-  "mp": 50,
-  "gf": 91,
-  "ga": 46,
+  "mp": 51,
+  "gf": 92,
+  "ga": 47,
   "ligue": "Brasileirao"
  },
  "Coritiba": {
-  "mp": 37,
-  "gf": 43,
-  "ga": 54,
+  "mp": 38,
+  "gf": 44,
+  "ga": 55,
   "ligue": "Brasileirao"
  },
  "Bragantino": {
-  "mp": 37,
-  "gf": 46,
-  "ga": 42,
+  "mp": 38,
+  "gf": 48,
+  "ga": 43,
   "ligue": "Brasileirao"
  },
  "Internacional": {
-  "mp": 37,
-  "gf": 42,
-  "ga": 49,
+  "mp": 38,
+  "gf": 44,
+  "ga": 52,
   "ligue": "Brasileirao"
  },
  "Paranaense": {
-  "mp": 37,
-  "gf": 56,
-  "ga": 50,
+  "mp": 38,
+  "gf": 57,
+  "ga": 51,
   "ligue": "Brasileirao"
  },
  "Clube do Remo": {
-  "mp": 37,
+  "mp": 38,
   "gf": 42,
-  "ga": 64,
+  "ga": 67,
   "ligue": "Brasileirao"
  },
  "Fluminense": {
-  "mp": 49,
-  "gf": 78,
-  "ga": 64,
+  "mp": 50,
+  "gf": 79,
+  "ga": 66,
   "ligue": "Brasileirao"
  },
  "Grêmio": {
-  "mp": 37,
-  "gf": 41,
+  "mp": 38,
+  "gf": 42,
   "ga": 50,
   "ligue": "Brasileirao"
  },
  "Chapecoense": {
-  "mp": 37,
+  "mp": 38,
   "gf": 37,
   "ga": 74,
   "ligue": "Brasileirao"
  },
  "Santos": {
-  "mp": 37,
-  "gf": 54,
+  "mp": 38,
+  "gf": 58,
   "ga": 53,
   "ligue": "Brasileirao"
  },
  "Corinthians": {
-  "mp": 47,
-  "gf": 54,
+  "mp": 48,
+  "gf": 57,
   "ga": 50,
   "ligue": "Brasileirao"
  },
  "Bahia": {
-  "mp": 39,
-  "gf": 57,
-  "ga": 53,
+  "mp": 40,
+  "gf": 59,
+  "ga": 54,
   "ligue": "Brasileirao"
  },
  "São Paulo": {
-  "mp": 37,
-  "gf": 43,
-  "ga": 42,
+  "mp": 38,
+  "gf": 44,
+  "ga": 43,
   "ligue": "Brasileirao"
  },
  "Flamengo": {
-  "mp": 48,
+  "mp": 49,
   "gf": 95,
   "ga": 41,
   "ligue": "Brasileirao"
  },
  "Mirassol": {
-  "mp": 45,
+  "mp": 46,
   "gf": 54,
-  "ga": 59,
+  "ga": 60,
   "ligue": "Brasileirao"
  },
  "Vasco da Gama": {
-  "mp": 37,
-  "gf": 49,
+  "mp": 38,
+  "gf": 52,
   "ga": 52,
   "ligue": "Brasileirao"
  },
  "Botafogo": {
-  "mp": 41,
+  "mp": 42,
   "gf": 51,
-  "ga": 63,
+  "ga": 67,
   "ligue": "Brasileirao"
  },
  "Cruzeiro": {
-  "mp": 45,
-  "gf": 70,
-  "ga": 56,
+  "mp": 46,
+  "gf": 73,
+  "ga": 58,
   "ligue": "Brasileirao"
  },
  "The Strongest": {
