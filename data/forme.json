@@ -240,9 +240,9 @@
   "ligue": "Liga"
  },
  "Seville": {
-  "mp": 14,
-  "gf": 22,
-  "ga": 22,
+  "mp": 15,
+  "gf": 28,
+  "ga": 23,
   "ligue": "Liga"
  },
  "Rayo Vallecano": {
@@ -294,9 +294,9 @@
   "ligue": "Liga"
  },
  "Malaga": {
-  "mp": 14,
-  "gf": 12,
-  "ga": 28,
+  "mp": 15,
+  "gf": 13,
+  "ga": 34,
   "ligue": "Liga"
  },
  "Real Betis": {
@@ -390,9 +390,9 @@
   "ligue": "Serie A"
  },
  "Cagliari": {
-  "mp": 13,
-  "gf": 10,
-  "ga": 18,
+  "mp": 14,
+  "gf": 11,
+  "ga": 21,
   "ligue": "Serie A"
  },
  "Frosinone": {
@@ -408,9 +408,9 @@
   "ligue": "Serie A"
  },
  "Venise": {
-  "mp": 13,
-  "gf": 8,
-  "ga": 25,
+  "mp": 14,
+  "gf": 10,
+  "ga": 26,
   "ligue": "Serie A"
  },
  "Lecce": {
@@ -426,9 +426,9 @@
   "ligue": "Serie A"
  },
  "Sassuolo": {
-  "mp": 13,
-  "gf": 16,
-  "ga": 31,
+  "mp": 14,
+  "gf": 17,
+  "ga": 33,
   "ligue": "Serie A"
  },
  "Torino": {
@@ -462,9 +462,9 @@
   "ligue": "Serie A"
  },
  "Fiorentina": {
-  "mp": 13,
-  "gf": 17,
-  "ga": 29,
+  "mp": 14,
+  "gf": 20,
+  "ga": 30,
   "ligue": "Serie A"
  },
  "Bayern Munich": {
@@ -738,15 +738,15 @@
   "ligue": "Primeira Liga"
  },
  "Alverca": {
-  "mp": 12,
-  "gf": 16,
-  "ga": 16,
+  "mp": 13,
+  "gf": 20,
+  "ga": 18,
   "ligue": "Primeira Liga"
  },
  "Moreirense": {
-  "mp": 12,
-  "gf": 13,
-  "ga": 20,
+  "mp": 13,
+  "gf": 15,
+  "ga": 24,
   "ligue": "Primeira Liga"
  },
  "Braga": {
