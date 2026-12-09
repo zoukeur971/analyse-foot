@@ -792,33 +792,33 @@
   "ligue": "Primeira Liga"
  },
  "Wolverhampton": {
-  "mp": 10,
-  "gf": 19,
+  "mp": 11,
+  "gf": 20,
   "ga": 7,
   "ligue": "Championship"
  },
  "Blackburn": {
-  "mp": 9,
-  "gf": 12,
-  "ga": 14,
+  "mp": 10,
+  "gf": 14,
+  "ga": 16,
   "ligue": "Championship"
  },
  "Norwich": {
-  "mp": 10,
-  "gf": 22,
-  "ga": 11,
+  "mp": 11,
+  "gf": 24,
+  "ga": 13,
   "ligue": "Championship"
  },
  "West Brom": {
-  "mp": 9,
-  "gf": 18,
-  "ga": 7,
+  "mp": 10,
+  "gf": 19,
+  "ga": 8,
   "ligue": "Championship"
  },
  "Charlton": {
-  "mp": 9,
+  "mp": 10,
   "gf": 12,
-  "ga": 13,
+  "ga": 15,
   "ligue": "Championship"
  },
  "Derby County": {
@@ -828,9 +828,9 @@
   "ligue": "Championship"
  },
  "Birmingham": {
-  "mp": 9,
-  "gf": 14,
-  "ga": 11,
+  "mp": 10,
+  "gf": 17,
+  "ga": 14,
   "ligue": "Championship"
  },
  "Southampton": {
@@ -846,15 +846,15 @@
   "ligue": "Championship"
  },
  "Swansea": {
-  "mp": 10,
-  "gf": 19,
-  "ga": 17,
+  "mp": 11,
+  "gf": 20,
+  "ga": 19,
   "ligue": "Championship"
  },
  "Millwall": {
-  "mp": 9,
-  "gf": 8,
-  "ga": 15,
+  "mp": 10,
+  "gf": 10,
+  "ga": 17,
   "ligue": "Championship"
  },
  "Portsmouth": {
@@ -864,33 +864,33 @@
   "ligue": "Championship"
  },
  "Bolton": {
-  "mp": 8,
-  "gf": 14,
-  "ga": 18,
+  "mp": 9,
+  "gf": 16,
+  "ga": 19,
   "ligue": "Championship"
  },
  "Middlesbrough": {
-  "mp": 8,
-  "gf": 13,
+  "mp": 9,
+  "gf": 15,
   "ga": 7,
   "ligue": "Championship"
  },
  "Sheffield Utd": {
-  "mp": 8,
-  "gf": 13,
-  "ga": 8,
+  "mp": 9,
+  "gf": 15,
+  "ga": 10,
   "ligue": "Championship"
  },
  "Cardiff": {
-  "mp": 8,
-  "gf": 13,
-  "ga": 21,
+  "mp": 9,
+  "gf": 14,
+  "ga": 22,
   "ligue": "Championship"
  },
  "QPR": {
-  "mp": 8,
+  "mp": 9,
   "gf": 12,
-  "ga": 9,
+  "ga": 10,
   "ligue": "Championship"
  },
  "Stoke": {
@@ -918,21 +918,21 @@
   "ligue": "Championship"
  },
  "West Ham": {
-  "mp": 8,
+  "mp": 9,
   "gf": 10,
-  "ga": 14,
+  "ga": 16,
   "ligue": "Championship"
  },
  "Wrexham": {
-  "mp": 8,
-  "gf": 7,
+  "mp": 9,
+  "gf": 9,
   "ga": 6,
   "ligue": "Championship"
  },
  "Watford": {
-  "mp": 8,
-  "gf": 4,
-  "ga": 11,
+  "mp": 9,
+  "gf": 7,
+  "ga": 14,
   "ligue": "Championship"
  },
  "Mineiro": {
