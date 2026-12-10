@@ -246,9 +246,9 @@
   "ligue": "Liga"
  },
  "Rayo Vallecano": {
-  "mp": 14,
+  "mp": 15,
   "gf": 18,
-  "ga": 23,
+  "ga": 28,
   "ligue": "Liga"
  },
  "Racing Santander": {
@@ -312,8 +312,8 @@
   "ligue": "Liga"
  },
  "Athletic Bilbao": {
-  "mp": 14,
-  "gf": 20,
+  "mp": 15,
+  "gf": 25,
   "ga": 16,
   "ligue": "Liga"
  },
@@ -822,8 +822,8 @@
   "ligue": "Championship"
  },
  "Derby County": {
-  "mp": 10,
-  "gf": 8,
+  "mp": 11,
+  "gf": 11,
   "ga": 19,
   "ligue": "Championship"
  },
@@ -834,15 +834,15 @@
   "ligue": "Championship"
  },
  "Southampton": {
-  "mp": 9,
-  "gf": 15,
-  "ga": 11,
+  "mp": 10,
+  "gf": 16,
+  "ga": 12,
   "ligue": "Championship"
  },
  "Burnley": {
-  "mp": 9,
-  "gf": 11,
-  "ga": 16,
+  "mp": 10,
+  "gf": 12,
+  "ga": 17,
   "ligue": "Championship"
  },
  "Swansea": {
@@ -858,8 +858,8 @@
   "ligue": "Championship"
  },
  "Portsmouth": {
-  "mp": 9,
-  "gf": 9,
+  "mp": 10,
+  "gf": 10,
   "ga": 9,
   "ligue": "Championship"
  },
@@ -894,26 +894,26 @@
   "ligue": "Championship"
  },
  "Stoke": {
-  "mp": 8,
+  "mp": 9,
   "gf": 10,
-  "ga": 4,
+  "ga": 6,
   "ligue": "Championship"
  },
  "Bristol City": {
-  "mp": 8,
+  "mp": 9,
   "gf": 7,
-  "ga": 17,
+  "ga": 20,
   "ligue": "Championship"
  },
  "Preston NE": {
-  "mp": 8,
+  "mp": 9,
   "gf": 11,
-  "ga": 9,
+  "ga": 10,
   "ligue": "Championship"
  },
  "Lincoln City": {
-  "mp": 8,
-  "gf": 8,
+  "mp": 9,
+  "gf": 10,
   "ga": 15,
   "ligue": "Championship"
  },
