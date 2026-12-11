@@ -2,46 +2,6 @@
  {
   "saison": "",
   "comp": "Primeira Liga",
-  "dom": "Rio Ave",
-  "ext": "Sporting CP",
-  "bd": 0,
-  "be": 4
- },
- {
-  "saison": "",
-  "comp": "Primeira Liga",
-  "dom": "Alverca",
-  "ext": "Santa Clara",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Primeira Liga",
-  "dom": "Arouca",
-  "ext": "Marítimo",
-  "bd": 2,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Primeira Liga",
-  "dom": "Acad. Viseu",
-  "ext": "Porto",
-  "bd": 0,
-  "be": 3
- },
- {
-  "saison": "",
-  "comp": "Primeira Liga",
-  "dom": "CD Nacional",
-  "ext": "Amadora",
-  "bd": 2,
-  "be": 3
- },
- {
-  "saison": "",
-  "comp": "Primeira Liga",
   "dom": "Casa Pia",
   "ext": "Moreirense",
   "bd": 0,
@@ -9598,5 +9558,45 @@
   "ext": "Lille",
   "bd": 0,
   "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Ligue 1",
+  "dom": "Auxerre",
+  "ext": "Toulouse",
+  "bd": 1,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Rayo Vallecano",
+  "ext": "Athletic Bilbao",
+  "bd": 0,
+  "be": 5
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Elche",
+  "ext": "Seville",
+  "bd": 0,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Serie A",
+  "dom": "Udinese",
+  "ext": "Frosinone",
+  "bd": 2,
+  "be": 3
+ },
+ {
+  "saison": "",
+  "comp": "Bundesliga",
+  "dom": "Hambourg",
+  "ext": "Schalke 04",
+  "bd": 1,
+  "be": 3
  }
 ]

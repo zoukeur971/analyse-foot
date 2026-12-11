@@ -18,9 +18,9 @@
   "ligue": "Ligue 1"
  },
  "Auxerre": {
-  "mp": 13,
-  "gf": 15,
-  "ga": 28,
+  "mp": 14,
+  "gf": 16,
+  "ga": 29,
   "ligue": "Ligue 1"
  },
  "Le Mans": {
@@ -60,9 +60,9 @@
   "ligue": "Ligue 1"
  },
  "Toulouse": {
-  "mp": 13,
-  "gf": 19,
-  "ga": 19,
+  "mp": 14,
+  "gf": 20,
+  "ga": 20,
   "ligue": "Ligue 1"
  },
  "Lyon": {
@@ -240,7 +240,7 @@
   "ligue": "Liga"
  },
  "Seville": {
-  "mp": 15,
+  "mp": 16,
   "gf": 28,
   "ga": 23,
   "ligue": "Liga"
@@ -282,7 +282,7 @@
   "ligue": "Liga"
  },
  "Elche": {
-  "mp": 15,
+  "mp": 16,
   "gf": 17,
   "ga": 26,
   "ligue": "Liga"
@@ -348,9 +348,9 @@
   "ligue": "Liga"
  },
  "Udinese": {
-  "mp": 14,
-  "gf": 14,
-  "ga": 30,
+  "mp": 15,
+  "gf": 16,
+  "ga": 33,
   "ligue": "Serie A"
  },
  "Como": {
@@ -396,9 +396,9 @@
   "ligue": "Serie A"
  },
  "Frosinone": {
-  "mp": 14,
-  "gf": 32,
-  "ga": 24,
+  "mp": 15,
+  "gf": 35,
+  "ga": 26,
   "ligue": "Serie A"
  },
  "Juventus": {
@@ -864,8 +864,8 @@
   "ligue": "Championship"
  },
  "Bolton": {
-  "mp": 9,
-  "gf": 16,
+  "mp": 10,
+  "gf": 17,
   "ga": 19,
   "ligue": "Championship"
  },
@@ -924,9 +924,9 @@
   "ligue": "Championship"
  },
  "Wrexham": {
-  "mp": 9,
+  "mp": 10,
   "gf": 9,
-  "ga": 6,
+  "ga": 7,
   "ligue": "Championship"
  },
  "Watford": {
