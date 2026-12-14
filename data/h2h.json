@@ -1,134 +1,6 @@
 [
  {
   "saison": "",
-  "comp": "Championship",
-  "dom": "Portsmouth",
-  "ext": "Cardiff",
-  "bd": 2,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "West Brom",
-  "ext": "Watford",
-  "bd": 1,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "West Ham",
-  "ext": "Derby County",
-  "bd": 3,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Burnley",
-  "ext": "Bristol City",
-  "bd": 1,
-  "be": 2
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Millwall",
-  "ext": "Bolton",
-  "bd": 4,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Swansea",
-  "ext": "Wrexham",
-  "bd": 0,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Birmingham",
-  "ext": "Wolverhampton",
-  "bd": 2,
-  "be": 2
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Blackburn",
-  "ext": "Sheffield Utd",
-  "bd": 1,
-  "be": 2
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Southampton",
-  "ext": "Swansea",
-  "bd": 3,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Watford",
-  "ext": "Preston NE",
-  "bd": 2,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Cardiff",
-  "ext": "Stoke",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Wrexham",
-  "ext": "Burnley",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Bolton",
-  "ext": "West Ham",
-  "bd": 2,
-  "be": 3
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Derby County",
-  "ext": "West Brom",
-  "bd": 0,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Norwich",
-  "ext": "Birmingham",
-  "bd": 2,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "Charlton",
-  "ext": "QPR",
-  "bd": 0,
-  "be": 0
- },
- {
-  "saison": "",
   "comp": "Brasileirao",
   "dom": "Fluminense",
   "ext": "Clube do Remo",
@@ -9597,6 +9469,134 @@
   "dom": "Lincoln City",
   "ext": "Norwich",
   "bd": 2,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Ligue 1",
+  "dom": "Lorient",
+  "ext": "Lille",
+  "bd": 2,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Ligue 1",
+  "dom": "Rennes",
+  "ext": "Monaco",
+  "bd": 4,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Ligue 1",
+  "dom": "Lyon",
+  "ext": "Marseille",
+  "bd": 1,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Crystal Palace",
+  "ext": "Manchester United",
+  "bd": 2,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Hull City",
+  "ext": "Tottenham",
+  "bd": 2,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Real Betis",
+  "ext": "Racing Santander",
+  "bd": 1,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Real Madrid",
+  "ext": "Osasuna",
+  "bd": 5,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Espanyol",
+  "ext": "Celta Vigo",
+  "bd": 1,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Serie A",
+  "dom": "Naples",
+  "ext": "Milan",
+  "bd": 1,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Bundesliga",
+  "dom": "Werder Breme",
+  "ext": "Leverkusen",
+  "bd": 0,
+  "be": 3
+ },
+ {
+  "saison": "",
+  "comp": "Eredivisie",
+  "dom": "Ajax",
+  "ext": "Cambuur",
+  "bd": 2,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Casa Pia",
+  "ext": "Club Nacional",
+  "bd": 0,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Moreirense",
+  "ext": "Famalicão",
+  "bd": 2,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Vitória",
+  "ext": "Alverca",
+  "bd": 2,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Porto",
+  "ext": "Amadora",
+  "bd": 3,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "SL Benfica",
+  "ext": "Braga",
+  "bd": 3,
   "be": 2
  }
 ]
