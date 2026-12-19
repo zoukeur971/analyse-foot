@@ -2,46 +2,6 @@
  {
   "saison": "",
   "comp": "Brasileirao",
-  "dom": "Cruzeiro",
-  "ext": "Flamengo",
-  "bd": 2,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Brasileirao",
-  "dom": "Bragantino",
-  "ext": "Grêmio",
-  "bd": 1,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Brasileirao",
-  "dom": "Palmeiras",
-  "ext": "Vasco da Gama",
-  "bd": 4,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Brasileirao",
-  "dom": "Vitória",
-  "ext": "Bahia",
-  "bd": 0,
-  "be": 2
- },
- {
-  "saison": "",
-  "comp": "Brasileirao",
-  "dom": "Chapecoense",
-  "ext": "São Paulo",
-  "bd": 1,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Brasileirao",
   "dom": "Santos",
   "ext": "Mirassol",
   "bd": 1,
@@ -9598,5 +9558,45 @@
   "ext": "Monza",
   "bd": 1,
   "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Serie A",
+  "dom": "Frosinone",
+  "ext": "Lazio",
+  "bd": 2,
+  "be": 6
+ },
+ {
+  "saison": "",
+  "comp": "Serie A",
+  "dom": "Lecce",
+  "ext": "Inter",
+  "bd": 1,
+  "be": 5
+ },
+ {
+  "saison": "",
+  "comp": "Bundesliga",
+  "dom": "Bayern Munich",
+  "ext": "Werder Breme",
+  "bd": 2,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Eredivisie",
+  "dom": "Telstar",
+  "ext": "Willem II",
+  "bd": 2,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Championship",
+  "dom": "West Brom",
+  "ext": "Sheffield Utd",
+  "bd": 2,
+  "be": 0
  }
 ]
