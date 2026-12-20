@@ -1,5 +1,5 @@
 {
- "avantage_terrain": 1.231,
+ "avantage_terrain": 1.2186,
  "rho": -0.02,
  "kelly": 0.25,
  "bankroll": 50,
@@ -8,7 +8,7 @@
  "poids_h2h": 0.08,
  "poids_forme": 0.25,
  "divergence_max": 1.25,
- "correctif_buts": 0.8542,
+ "correctif_buts": 0.858,
  "poids_marche": 0.5,
  "proba_min_selection": 0.7,
  "edge_min_selection": 0.02,
@@ -16,12 +16,6 @@
  "auto_calibration": true,
  "auto_poids_marche": false,
  "historique": [
-  {
-   "date": "2026-09-16",
-   "n": 142,
-   "correctif_buts": 1.18,
-   "avantage_terrain": 1.0
-  },
   {
    "date": "2026-09-17",
    "n": 146,
@@ -375,6 +369,12 @@
    "n": 1092,
    "correctif_buts": 0.8542,
    "avantage_terrain": 1.231
+  },
+  {
+   "date": "2026-12-20",
+   "n": 1125,
+   "correctif_buts": 0.858,
+   "avantage_terrain": 1.2186
   }
  ]
 }
