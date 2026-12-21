@@ -108,9 +108,9 @@
   "ligue": "Ligue 1"
  },
  "Arsenal": {
-  "mp": 15,
-  "gf": 25,
-  "ga": 12,
+  "mp": 16,
+  "gf": 28,
+  "ga": 14,
   "ligue": "Premier League"
  },
  "Coventry": {
@@ -126,27 +126,27 @@
   "ligue": "Premier League"
  },
  "Manchester United": {
-  "mp": 15,
-  "gf": 19,
-  "ga": 32,
+  "mp": 16,
+  "gf": 21,
+  "ga": 35,
   "ligue": "Premier League"
  },
  "Ipswich": {
-  "mp": 15,
+  "mp": 16,
   "gf": 18,
-  "ga": 31,
+  "ga": 35,
   "ligue": "Premier League"
  },
  "Sunderland": {
-  "mp": 15,
-  "gf": 12,
-  "ga": 23,
+  "mp": 16,
+  "gf": 14,
+  "ga": 25,
   "ligue": "Premier League"
  },
  "Nottingham Forest": {
-  "mp": 15,
-  "gf": 15,
-  "ga": 20,
+  "mp": 16,
+  "gf": 17,
+  "ga": 21,
   "ligue": "Premier League"
  },
  "Leeds": {
@@ -156,15 +156,15 @@
   "ligue": "Premier League"
  },
  "Everton": {
-  "mp": 15,
-  "gf": 17,
-  "ga": 21,
+  "mp": 16,
+  "gf": 18,
+  "ga": 23,
   "ligue": "Premier League"
  },
  "Crystal Palace": {
-  "mp": 15,
-  "gf": 20,
-  "ga": 36,
+  "mp": 16,
+  "gf": 22,
+  "ga": 38,
   "ligue": "Premier League"
  },
  "Brentford": {
@@ -192,8 +192,8 @@
   "ligue": "Premier League"
  },
  "Brighton": {
-  "mp": 15,
-  "gf": 28,
+  "mp": 16,
+  "gf": 32,
   "ga": 11,
   "ligue": "Premier League"
  },
@@ -228,14 +228,14 @@
   "ligue": "Premier League"
  },
  "Alaves": {
-  "mp": 16,
-  "gf": 25,
+  "mp": 17,
+  "gf": 27,
   "ga": 24,
   "ligue": "Liga"
  },
  "Getafe": {
-  "mp": 16,
-  "gf": 8,
+  "mp": 17,
+  "gf": 9,
   "ga": 26,
   "ligue": "Liga"
  },
@@ -246,9 +246,9 @@
   "ligue": "Liga"
  },
  "Rayo Vallecano": {
-  "mp": 16,
-  "gf": 18,
-  "ga": 30,
+  "mp": 17,
+  "gf": 21,
+  "ga": 32,
   "ligue": "Liga"
  },
  "Racing Santander": {
@@ -270,33 +270,33 @@
   "ligue": "Liga"
  },
  "Levante": {
-  "mp": 16,
+  "mp": 17,
   "gf": 22,
-  "ga": 30,
+  "ga": 31,
   "ligue": "Liga"
  },
  "Deportivo La Corogne": {
-  "mp": 16,
+  "mp": 17,
   "gf": 20,
-  "ga": 24,
+  "ga": 27,
   "ligue": "Liga"
  },
  "Elche": {
-  "mp": 16,
+  "mp": 17,
   "gf": 17,
-  "ga": 26,
+  "ga": 28,
   "ligue": "Liga"
  },
  "Atletico Madrid": {
-  "mp": 17,
-  "gf": 37,
+  "mp": 18,
+  "gf": 39,
   "ga": 22,
   "ligue": "Liga"
  },
  "Malaga": {
-  "mp": 16,
-  "gf": 13,
-  "ga": 40,
+  "mp": 17,
+  "gf": 15,
+  "ga": 43,
   "ligue": "Liga"
  },
  "Real Betis": {
@@ -324,14 +324,14 @@
   "ligue": "Liga"
  },
  "Celta Vigo": {
-  "mp": 16,
+  "mp": 17,
   "gf": 14,
-  "ga": 19,
+  "ga": 21,
   "ligue": "Liga"
  },
  "Real Madrid": {
-  "mp": 17,
-  "gf": 44,
+  "mp": 18,
+  "gf": 47,
   "ga": 14,
   "ligue": "Liga"
  },
@@ -348,8 +348,8 @@
   "ligue": "Liga"
  },
  "Udinese": {
-  "mp": 15,
-  "gf": 16,
+  "mp": 16,
+  "gf": 18,
   "ga": 33,
   "ligue": "Serie A"
  },
@@ -366,21 +366,21 @@
   "ligue": "Serie A"
  },
  "Monza": {
-  "mp": 15,
-  "gf": 24,
-  "ga": 30,
+  "mp": 16,
+  "gf": 26,
+  "ga": 31,
   "ligue": "Serie A"
  },
  "Genoa": {
-  "mp": 15,
+  "mp": 16,
   "gf": 15,
-  "ga": 25,
+  "ga": 27,
   "ligue": "Serie A"
  },
  "Naples": {
-  "mp": 15,
-  "gf": 20,
-  "ga": 16,
+  "mp": 16,
+  "gf": 22,
+  "ga": 18,
   "ligue": "Serie A"
  },
  "Parme": {
@@ -390,9 +390,9 @@
   "ligue": "Serie A"
  },
  "Cagliari": {
-  "mp": 15,
+  "mp": 16,
   "gf": 11,
-  "ga": 21,
+  "ga": 22,
   "ligue": "Serie A"
  },
  "Frosinone": {
@@ -408,9 +408,9 @@
   "ligue": "Serie A"
  },
  "Venise": {
-  "mp": 15,
-  "gf": 10,
-  "ga": 26,
+  "mp": 16,
+  "gf": 11,
+  "ga": 28,
   "ligue": "Serie A"
  },
  "Lecce": {
@@ -420,9 +420,9 @@
   "ligue": "Serie A"
  },
  "Atalanta": {
-  "mp": 15,
-  "gf": 28,
-  "ga": 27,
+  "mp": 16,
+  "gf": 30,
+  "ga": 29,
   "ligue": "Serie A"
  },
  "Sassuolo": {
@@ -432,8 +432,8 @@
   "ligue": "Serie A"
  },
  "Torino": {
-  "mp": 15,
-  "gf": 21,
+  "mp": 16,
+  "gf": 22,
   "ga": 25,
   "ligue": "Serie A"
  },
@@ -444,9 +444,9 @@
   "ligue": "Serie A"
  },
  "Bologne": {
-  "mp": 15,
-  "gf": 19,
-  "ga": 17,
+  "mp": 16,
+  "gf": 22,
+  "ga": 18,
   "ligue": "Serie A"
  },
  "Lazio": {
@@ -462,9 +462,9 @@
   "ligue": "Serie A"
  },
  "Fiorentina": {
-  "mp": 15,
-  "gf": 20,
-  "ga": 31,
+  "mp": 16,
+  "gf": 21,
+  "ga": 34,
   "ligue": "Serie A"
  },
  "Bayern Munich": {
@@ -474,87 +474,87 @@
   "ligue": "Bundesliga"
  },
  "Stuttgart": {
-  "mp": 13,
-  "gf": 21,
-  "ga": 23,
-  "ligue": "Bundesliga"
- },
- "RB Leipzig": {
-  "mp": 13,
-  "gf": 36,
-  "ga": 23,
-  "ligue": "Bundesliga"
- },
- "Monchengladbach": {
-  "mp": 13,
-  "gf": 18,
-  "ga": 34,
-  "ligue": "Bundesliga"
- },
- "Mayence": {
-  "mp": 13,
-  "gf": 25,
-  "ga": 28,
-  "ligue": "Bundesliga"
- },
- "Paderborn": {
-  "mp": 13,
-  "gf": 17,
-  "ga": 21,
-  "ligue": "Bundesliga"
- },
- "Union Berlin": {
-  "mp": 13,
-  "gf": 11,
-  "ga": 32,
-  "ligue": "Bundesliga"
- },
- "Eintracht Francfort": {
-  "mp": 13,
+  "mp": 14,
   "gf": 22,
   "ga": 25,
   "ligue": "Bundesliga"
  },
- "Elversberg": {
-  "mp": 13,
-  "gf": 26,
-  "ga": 27,
+ "RB Leipzig": {
+  "mp": 14,
+  "gf": 38,
+  "ga": 23,
   "ligue": "Bundesliga"
  },
- "Leverkusen": {
-  "mp": 13,
-  "gf": 32,
-  "ga": 19,
+ "Monchengladbach": {
+  "mp": 14,
+  "gf": 19,
+  "ga": 36,
   "ligue": "Bundesliga"
  },
- "Cologne": {
-  "mp": 13,
-  "gf": 20,
-  "ga": 18,
+ "Mayence": {
+  "mp": 14,
+  "gf": 27,
+  "ga": 30,
   "ligue": "Bundesliga"
  },
- "Hoffenheim": {
-  "mp": 13,
-  "gf": 20,
+ "Paderborn": {
+  "mp": 14,
+  "gf": 19,
   "ga": 24,
   "ligue": "Bundesliga"
  },
- "Borussia Dortmund": {
-  "mp": 13,
-  "gf": 23,
-  "ga": 11,
+ "Union Berlin": {
+  "mp": 14,
+  "gf": 12,
+  "ga": 37,
   "ligue": "Bundesliga"
  },
- "Hambourg": {
-  "mp": 13,
-  "gf": 13,
+ "Eintracht Francfort": {
+  "mp": 14,
+  "gf": 23,
+  "ga": 29,
+  "ligue": "Bundesliga"
+ },
+ "Elversberg": {
+  "mp": 14,
+  "gf": 27,
   "ga": 28,
   "ligue": "Bundesliga"
  },
+ "Leverkusen": {
+  "mp": 14,
+  "gf": 36,
+  "ga": 20,
+  "ligue": "Bundesliga"
+ },
+ "Cologne": {
+  "mp": 14,
+  "gf": 22,
+  "ga": 20,
+  "ligue": "Bundesliga"
+ },
+ "Hoffenheim": {
+  "mp": 14,
+  "gf": 25,
+  "ga": 25,
+  "ligue": "Bundesliga"
+ },
+ "Borussia Dortmund": {
+  "mp": 14,
+  "gf": 23,
+  "ga": 13,
+  "ligue": "Bundesliga"
+ },
+ "Hambourg": {
+  "mp": 14,
+  "gf": 14,
+  "ga": 29,
+  "ligue": "Bundesliga"
+ },
  "Fribourg": {
-  "mp": 13,
-  "gf": 28,
-  "ga": 14,
+  "mp": 14,
+  "gf": 30,
+  "ga": 15,
   "ligue": "Bundesliga"
  },
  "Werder Breme": {
@@ -564,21 +564,21 @@
   "ligue": "Bundesliga"
  },
  "Augsbourg": {
-  "mp": 13,
-  "gf": 31,
-  "ga": 25,
+  "mp": 14,
+  "gf": 34,
+  "ga": 27,
   "ligue": "Bundesliga"
  },
  "Schalke 04": {
-  "mp": 13,
-  "gf": 9,
-  "ga": 21,
+  "mp": 14,
+  "gf": 11,
+  "ga": 22,
   "ligue": "Bundesliga"
  },
  "Cambuur": {
-  "mp": 16,
-  "gf": 32,
-  "ga": 35,
+  "mp": 17,
+  "gf": 33,
+  "ga": 37,
   "ligue": "Eredivisie"
  },
  "Excelsior": {
@@ -588,8 +588,8 @@
   "ligue": "Eredivisie"
  },
  "NEC": {
-  "mp": 16,
-  "gf": 25,
+  "mp": 17,
+  "gf": 28,
   "ga": 26,
   "ligue": "Eredivisie"
  },
@@ -600,7 +600,7 @@
   "ligue": "Eredivisie"
  },
  "Go Ahead": {
-  "mp": 16,
+  "mp": 17,
   "gf": 27,
   "ga": 37,
   "ligue": "Eredivisie"
@@ -612,8 +612,8 @@
   "ligue": "Eredivisie"
  },
  "PSV": {
-  "mp": 16,
-  "gf": 54,
+  "mp": 17,
+  "gf": 55,
   "ga": 18,
   "ligue": "Eredivisie"
  },
@@ -630,9 +630,9 @@
   "ligue": "Eredivisie"
  },
  "Den Haag": {
-  "mp": 15,
+  "mp": 16,
   "gf": 19,
-  "ga": 32,
+  "ga": 35,
   "ligue": "Eredivisie"
  },
  "Sparta": {
@@ -642,15 +642,15 @@
   "ligue": "Eredivisie"
  },
  "Feyenoord": {
-  "mp": 16,
-  "gf": 44,
-  "ga": 28,
+  "mp": 17,
+  "gf": 45,
+  "ga": 32,
   "ligue": "Eredivisie"
  },
  "Groningen": {
-  "mp": 16,
-  "gf": 38,
-  "ga": 38,
+  "mp": 17,
+  "gf": 40,
+  "ga": 39,
   "ligue": "Eredivisie"
  },
  "Utrecht": {
@@ -660,13 +660,13 @@
   "ligue": "Eredivisie"
  },
  "Zwolle": {
-  "mp": 16,
+  "mp": 17,
   "gf": 17,
-  "ga": 28,
+  "ga": 29,
   "ligue": "Eredivisie"
  },
  "Ajax": {
-  "mp": 16,
+  "mp": 17,
   "gf": 42,
   "ga": 17,
   "ligue": "Eredivisie"
@@ -678,9 +678,9 @@
   "ligue": "Eredivisie"
  },
  "Twente": {
-  "mp": 15,
-  "gf": 35,
-  "ga": 16,
+  "mp": 16,
+  "gf": 39,
+  "ga": 17,
   "ligue": "Eredivisie"
  },
  "Estoril Praia": {
@@ -696,9 +696,9 @@
   "ligue": "Primeira Liga"
  },
  "Marítimo": {
-  "mp": 13,
-  "gf": 13,
-  "ga": 28,
+  "mp": 14,
+  "gf": 14,
+  "ga": 29,
   "ligue": "Primeira Liga"
  },
  "Casa Pia": {
@@ -708,9 +708,9 @@
   "ligue": "Primeira Liga"
  },
  "Vitória": {
-  "mp": 52,
-  "gf": 58,
-  "ga": 74,
+  "mp": 53,
+  "gf": 59,
+  "ga": 75,
   "ligue": "Primeira Liga"
  },
  "Arouca": {
@@ -720,9 +720,9 @@
   "ligue": "Primeira Liga"
  },
  "Amadora": {
-  "mp": 14,
-  "gf": 21,
-  "ga": 26,
+  "mp": 15,
+  "gf": 22,
+  "ga": 27,
   "ligue": "Primeira Liga"
  },
  "Sporting CP": {
@@ -744,9 +744,9 @@
   "ligue": "Primeira Liga"
  },
  "Moreirense": {
-  "mp": 14,
-  "gf": 17,
-  "ga": 26,
+  "mp": 15,
+  "gf": 18,
+  "ga": 27,
   "ligue": "Primeira Liga"
  },
  "Braga": {
@@ -780,15 +780,15 @@
   "ligue": "Primeira Liga"
  },
  "Santa Clara": {
-  "mp": 14,
-  "gf": 20,
-  "ga": 12,
+  "mp": 15,
+  "gf": 21,
+  "ga": 13,
   "ligue": "Primeira Liga"
  },
  "Club Nacional": {
-  "mp": 20,
-  "gf": 21,
-  "ga": 33,
+  "mp": 21,
+  "gf": 22,
+  "ga": 34,
   "ligue": "Primeira Liga"
  },
  "Wolverhampton": {

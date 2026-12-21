@@ -1,206 +1,6 @@
 [
  {
   "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Porto",
-  "ext": "Manchester City",
-  "bd": 0,
-  "be": 2
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Borussia Dortmund",
-  "ext": "Villarreal",
-  "bd": 3,
-  "be": 2
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Lille",
-  "ext": "Real Betis",
-  "bd": 2,
-  "be": 3
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Barcelone",
-  "ext": "Feyenoord",
-  "bd": 5,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Stuttgart",
-  "ext": "Viking",
-  "bd": 3,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Liverpool",
-  "ext": "Atletico Madrid",
-  "bd": 2,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Paris Saint-Germain",
-  "ext": "Sl. Bratislava",
-  "bd": 6,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Naples",
-  "ext": "Arsenal",
-  "bd": 0,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Sporting CP",
-  "ext": "Galatasaray",
-  "bd": 3,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Primeira Liga",
-  "dom": "Amadora",
-  "ext": "Braga",
-  "bd": 2,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Copa Libertadores",
-  "dom": "Estudiantes LP",
-  "ext": "Corinthians",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Fenerbahçe",
-  "ext": "Roma",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "PSV",
-  "ext": "Shaktar",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Bayern Munich",
-  "ext": "Bodø/Glimt",
-  "bd": 5,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Manchester United",
-  "ext": "Sabah FK",
-  "bd": 4,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Como",
-  "ext": "RB Leipzig",
-  "bd": 4,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue des Champions",
-  "dom": "Slavia Praha",
-  "ext": "Lens",
-  "bd": 2,
-  "be": 3
- },
- {
-  "saison": "",
-  "comp": "Ligue 1",
-  "dom": "Rennes",
-  "ext": "Marseille",
-  "bd": 1,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Liga",
-  "dom": "Seville",
-  "ext": "Valence",
-  "bd": 1,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Serie A",
-  "dom": "Venise",
-  "ext": "Fiorentina",
-  "bd": 2,
-  "be": 4
- },
- {
-  "saison": "",
-  "comp": "Bundesliga",
-  "dom": "Union Berlin",
-  "ext": "Schalke 04",
-  "bd": 1,
-  "be": 3
- },
- {
-  "saison": "",
-  "comp": "Eredivisie",
-  "dom": "AZ",
-  "ext": "Willem II",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Championship",
-  "dom": "West Ham",
-  "ext": "Wrexham",
-  "bd": 6,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Brasileirao",
-  "dom": "Coritiba",
-  "ext": "Paranaense",
-  "bd": 3,
-  "be": 3
- },
- {
-  "saison": "",
-  "comp": "Copa Libertadores",
-  "dom": "Independiente",
-  "ext": "Flamengo",
-  "bd": 0,
-  "be": 2
- },
- {
-  "saison": "",
   "comp": "Ligue 1",
   "dom": "Strasbourg",
   "ext": "Monaco",
@@ -9598,5 +9398,205 @@
   "ext": "Blackburn",
   "bd": 3,
   "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Brighton",
+  "ext": "Ipswich",
+  "bd": 4,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Nottingham Forest",
+  "ext": "Everton",
+  "bd": 2,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Sunderland",
+  "ext": "Crystal Palace",
+  "bd": 2,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Arsenal",
+  "ext": "Manchester United",
+  "bd": 3,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Rayo Vallecano",
+  "ext": "Malaga",
+  "bd": 3,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Celta Vigo",
+  "ext": "Atletico Madrid",
+  "bd": 0,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Getafe",
+  "ext": "Levante",
+  "bd": 1,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Alaves",
+  "ext": "Elche",
+  "bd": 2,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Deportivo La Corogne",
+  "ext": "Real Madrid",
+  "bd": 0,
+  "be": 3
+ },
+ {
+  "saison": "",
+  "comp": "Serie A",
+  "dom": "Fiorentina",
+  "ext": "Bologne",
+  "bd": 1,
+  "be": 3
+ },
+ {
+  "saison": "",
+  "comp": "Serie A",
+  "dom": "Torino",
+  "ext": "Cagliari",
+  "bd": 1,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Serie A",
+  "dom": "Venise",
+  "ext": "Monza",
+  "bd": 1,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Serie A",
+  "dom": "Genoa",
+  "ext": "Udinese",
+  "bd": 0,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Serie A",
+  "dom": "Atalanta",
+  "ext": "Naples",
+  "bd": 2,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Bundesliga",
+  "dom": "Fribourg",
+  "ext": "Stuttgart",
+  "bd": 2,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Bundesliga",
+  "dom": "Union Berlin",
+  "ext": "Hoffenheim",
+  "bd": 1,
+  "be": 5
+ },
+ {
+  "saison": "",
+  "comp": "Bundesliga",
+  "dom": "Schalke 04",
+  "ext": "Monchengladbach",
+  "bd": 2,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Eredivisie",
+  "dom": "NEC",
+  "ext": "Den Haag",
+  "bd": 3,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Eredivisie",
+  "dom": "Cambuur",
+  "ext": "Groningen",
+  "bd": 1,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Eredivisie",
+  "dom": "Feyenoord",
+  "ext": "Twente",
+  "bd": 1,
+  "be": 4
+ },
+ {
+  "saison": "",
+  "comp": "Eredivisie",
+  "dom": "Go Ahead",
+  "ext": "Ajax",
+  "bd": 0,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Eredivisie",
+  "dom": "PSV",
+  "ext": "Zwolle",
+  "bd": 1,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Club Nacional",
+  "ext": "Moreirense",
+  "bd": 1,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Amadora",
+  "ext": "Marítimo",
+  "bd": 1,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Santa Clara",
+  "ext": "Vitória",
+  "bd": 1,
+  "be": 1
  }
 ]
