@@ -198,8 +198,8 @@
   "ligue": "Premier League"
  },
  "Aston Villa": {
-  "mp": 15,
-  "gf": 27,
+  "mp": 16,
+  "gf": 29,
   "ga": 23,
   "ligue": "Premier League"
  },
@@ -222,9 +222,9 @@
   "ligue": "Premier League"
  },
  "Chelsea": {
-  "mp": 15,
+  "mp": 16,
   "gf": 30,
-  "ga": 27,
+  "ga": 29,
   "ligue": "Premier League"
  },
  "Alaves": {
@@ -300,9 +300,9 @@
   "ligue": "Liga"
  },
  "Real Betis": {
-  "mp": 16,
-  "gf": 28,
-  "ga": 23,
+  "mp": 17,
+  "gf": 29,
+  "ga": 25,
   "ligue": "Liga"
  },
  "Real Sociedad": {
@@ -312,9 +312,9 @@
   "ligue": "Liga"
  },
  "Athletic Bilbao": {
-  "mp": 16,
-  "gf": 26,
-  "ga": 17,
+  "mp": 17,
+  "gf": 28,
+  "ga": 18,
   "ligue": "Liga"
  },
  "Valence": {
@@ -690,9 +690,9 @@
   "ligue": "Primeira Liga"
  },
  "Famalicão": {
-  "mp": 14,
-  "gf": 20,
-  "ga": 21,
+  "mp": 15,
+  "gf": 23,
+  "ga": 25,
   "ligue": "Primeira Liga"
  },
  "Marítimo": {
@@ -732,9 +732,9 @@
   "ligue": "Primeira Liga"
  },
  "Porto": {
-  "mp": 14,
-  "gf": 34,
-  "ga": 9,
+  "mp": 15,
+  "gf": 38,
+  "ga": 12,
   "ligue": "Primeira Liga"
  },
  "Alverca": {
@@ -762,15 +762,15 @@
   "ligue": "Primeira Liga"
  },
  "Rio Ave": {
-  "mp": 14,
-  "gf": 13,
-  "ga": 27,
+  "mp": 15,
+  "gf": 15,
+  "ga": 32,
   "ligue": "Primeira Liga"
  },
  "SL Benfica": {
-  "mp": 14,
-  "gf": 41,
-  "ga": 12,
+  "mp": 15,
+  "gf": 46,
+  "ga": 14,
   "ligue": "Primeira Liga"
  },
  "Acad. Viseu": {

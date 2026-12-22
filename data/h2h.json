@@ -2,38 +2,6 @@
  {
   "saison": "",
   "comp": "Ligue 1",
-  "dom": "Strasbourg",
-  "ext": "Monaco",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Ligue 1",
-  "dom": "Lorient",
-  "ext": "Toulouse",
-  "bd": 2,
-  "be": 2
- },
- {
-  "saison": "",
-  "comp": "Ligue 1",
-  "dom": "Auxerre",
-  "ext": "Nice",
-  "bd": 1,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Ligue 1",
-  "dom": "Le Havre",
-  "ext": "Angers",
-  "bd": 0,
-  "be": 0
- },
- {
-  "saison": "",
-  "comp": "Ligue 1",
   "dom": "Paris FC",
   "ext": "Lyon",
   "bd": 0,
@@ -9598,5 +9566,37 @@
   "ext": "Vitória",
   "bd": 1,
   "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Chelsea",
+  "ext": "Aston Villa",
+  "bd": 0,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Liga",
+  "dom": "Athletic Bilbao",
+  "ext": "Real Betis",
+  "bd": 2,
+  "be": 1
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Rio Ave",
+  "ext": "SL Benfica",
+  "bd": 2,
+  "be": 5
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Famalicão",
+  "ext": "Porto",
+  "bd": 3,
+  "be": 4
  }
 ]
