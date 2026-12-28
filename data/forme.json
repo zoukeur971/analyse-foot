@@ -108,15 +108,15 @@
   "ligue": "Ligue 1"
  },
  "Arsenal": {
-  "mp": 16,
-  "gf": 28,
-  "ga": 14,
+  "mp": 17,
+  "gf": 29,
+  "ga": 15,
   "ligue": "Premier League"
  },
  "Coventry": {
-  "mp": 16,
-  "gf": 17,
-  "ga": 34,
+  "mp": 17,
+  "gf": 18,
+  "ga": 37,
   "ligue": "Premier League"
  },
  "Hull City": {
@@ -126,8 +126,8 @@
   "ligue": "Premier League"
  },
  "Manchester United": {
-  "mp": 16,
-  "gf": 21,
+  "mp": 17,
+  "gf": 23,
   "ga": 35,
   "ligue": "Premier League"
  },
@@ -144,9 +144,9 @@
   "ligue": "Premier League"
  },
  "Nottingham Forest": {
-  "mp": 16,
+  "mp": 17,
   "gf": 17,
-  "ga": 21,
+  "ga": 23,
   "ligue": "Premier League"
  },
  "Leeds": {
@@ -162,9 +162,9 @@
   "ligue": "Premier League"
  },
  "Crystal Palace": {
-  "mp": 16,
-  "gf": 22,
-  "ga": 38,
+  "mp": 17,
+  "gf": 23,
+  "ga": 39,
   "ligue": "Premier League"
  },
  "Brentford": {
@@ -222,9 +222,9 @@
   "ligue": "Premier League"
  },
  "Chelsea": {
-  "mp": 16,
-  "gf": 30,
-  "ga": 29,
+  "mp": 17,
+  "gf": 33,
+  "ga": 30,
   "ligue": "Premier League"
  },
  "Alaves": {
