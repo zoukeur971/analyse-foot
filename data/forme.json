@@ -696,9 +696,9 @@
   "ligue": "Primeira Liga"
  },
  "Marítimo": {
-  "mp": 14,
+  "mp": 15,
   "gf": 14,
-  "ga": 29,
+  "ga": 31,
   "ligue": "Primeira Liga"
  },
  "Casa Pia": {
@@ -714,15 +714,15 @@
   "ligue": "Primeira Liga"
  },
  "Arouca": {
-  "mp": 15,
-  "gf": 17,
-  "ga": 13,
+  "mp": 16,
+  "gf": 18,
+  "ga": 14,
   "ligue": "Primeira Liga"
  },
  "Amadora": {
-  "mp": 15,
+  "mp": 16,
   "gf": 22,
-  "ga": 27,
+  "ga": 31,
   "ligue": "Primeira Liga"
  },
  "Sporting CP": {
@@ -732,9 +732,9 @@
   "ligue": "Primeira Liga"
  },
  "Porto": {
-  "mp": 15,
-  "gf": 38,
-  "ga": 12,
+  "mp": 16,
+  "gf": 41,
+  "ga": 13,
   "ligue": "Primeira Liga"
  },
  "Alverca": {
@@ -750,15 +750,15 @@
   "ligue": "Primeira Liga"
  },
  "Braga": {
-  "mp": 15,
-  "gf": 22,
+  "mp": 16,
+  "gf": 24,
   "ga": 19,
   "ligue": "Primeira Liga"
  },
  "Gil Vicente": {
-  "mp": 15,
-  "gf": 15,
-  "ga": 14,
+  "mp": 16,
+  "gf": 16,
+  "ga": 15,
   "ligue": "Primeira Liga"
  },
  "Rio Ave": {
@@ -780,15 +780,15 @@
   "ligue": "Primeira Liga"
  },
  "Santa Clara": {
-  "mp": 15,
-  "gf": 21,
+  "mp": 16,
+  "gf": 25,
   "ga": 13,
   "ligue": "Primeira Liga"
  },
  "Club Nacional": {
-  "mp": 21,
-  "gf": 22,
-  "ga": 34,
+  "mp": 22,
+  "gf": 23,
+  "ga": 37,
   "ligue": "Primeira Liga"
  },
  "Wolverhampton": {
