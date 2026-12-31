@@ -1,70 +1,6 @@
 [
  {
   "saison": "",
-  "comp": "Ligue 1",
-  "dom": "Le Mans",
-  "ext": "Lens",
-  "bd": 2,
-  "be": 2
- },
- {
-  "saison": "",
-  "comp": "Ligue 1",
-  "dom": "Brest",
-  "ext": "Paris Saint-Germain",
-  "bd": 0,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Premier League",
-  "dom": "Coventry",
-  "ext": "Brighton",
-  "bd": 0,
-  "be": 5
- },
- {
-  "saison": "",
-  "comp": "Premier League",
-  "dom": "Manchester United",
-  "ext": "Manchester City",
-  "bd": 0,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Liga",
-  "dom": "Celta Vigo",
-  "ext": "Malaga",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Liga",
-  "dom": "Levante",
-  "ext": "Barcelone",
-  "bd": 2,
-  "be": 4
- },
- {
-  "saison": "",
-  "comp": "Liga",
-  "dom": "Getafe",
-  "ext": "Deportivo La Corogne",
-  "bd": 1,
-  "be": 1
- },
- {
-  "saison": "",
-  "comp": "Liga",
-  "dom": "Real Sociedad",
-  "ext": "Atletico Madrid",
-  "bd": 0,
-  "be": 3
- },
- {
-  "saison": "",
   "comp": "Serie A",
   "dom": "Lecce",
   "ext": "Monza",
@@ -9598,5 +9534,69 @@
   "ext": "West Ham",
   "bd": 0,
   "be": 3
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Fulham",
+  "ext": "Arsenal",
+  "bd": 1,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Coventry",
+  "ext": "Brentford",
+  "bd": 1,
+  "be": 3
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Newcastle",
+  "ext": "Nottingham Forest",
+  "bd": 2,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Manchester United",
+  "ext": "Sunderland",
+  "bd": 2,
+  "be": 0
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Crystal Palace",
+  "ext": "Bournemouth",
+  "bd": 0,
+  "be": 2
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Aston Villa",
+  "ext": "Liverpool",
+  "bd": 2,
+  "be": 5
+ },
+ {
+  "saison": "",
+  "comp": "Premier League",
+  "dom": "Ipswich",
+  "ext": "Chelsea",
+  "bd": 0,
+  "be": 4
+ },
+ {
+  "saison": "",
+  "comp": "Primeira Liga",
+  "dom": "Estoril Praia",
+  "ext": "Alverca",
+  "bd": 1,
+  "be": 1
  }
 ]

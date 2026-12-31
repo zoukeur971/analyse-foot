@@ -108,15 +108,15 @@
   "ligue": "Ligue 1"
  },
  "Arsenal": {
-  "mp": 17,
-  "gf": 29,
-  "ga": 15,
+  "mp": 18,
+  "gf": 31,
+  "ga": 16,
   "ligue": "Premier League"
  },
  "Coventry": {
-  "mp": 17,
-  "gf": 18,
-  "ga": 37,
+  "mp": 18,
+  "gf": 19,
+  "ga": 40,
   "ligue": "Premier League"
  },
  "Hull City": {
@@ -126,27 +126,27 @@
   "ligue": "Premier League"
  },
  "Manchester United": {
-  "mp": 17,
-  "gf": 23,
+  "mp": 18,
+  "gf": 25,
   "ga": 35,
   "ligue": "Premier League"
  },
  "Ipswich": {
-  "mp": 17,
+  "mp": 18,
   "gf": 18,
-  "ga": 35,
+  "ga": 39,
   "ligue": "Premier League"
  },
  "Sunderland": {
-  "mp": 17,
+  "mp": 18,
   "gf": 16,
-  "ga": 25,
+  "ga": 27,
   "ligue": "Premier League"
  },
  "Nottingham Forest": {
-  "mp": 17,
-  "gf": 17,
-  "ga": 23,
+  "mp": 18,
+  "gf": 19,
+  "ga": 25,
   "ligue": "Premier League"
  },
  "Leeds": {
@@ -162,15 +162,15 @@
   "ligue": "Premier League"
  },
  "Crystal Palace": {
-  "mp": 17,
+  "mp": 18,
   "gf": 23,
-  "ga": 39,
+  "ga": 41,
   "ligue": "Premier League"
  },
  "Brentford": {
-  "mp": 17,
-  "gf": 29,
-  "ga": 17,
+  "mp": 18,
+  "gf": 32,
+  "ga": 18,
   "ligue": "Premier League"
  },
  "Tottenham": {
@@ -186,8 +186,8 @@
   "ligue": "Premier League"
  },
  "Bournemouth": {
-  "mp": 17,
-  "gf": 22,
+  "mp": 18,
+  "gf": 24,
   "ga": 23,
   "ligue": "Premier League"
  },
@@ -198,32 +198,32 @@
   "ligue": "Premier League"
  },
  "Aston Villa": {
-  "mp": 17,
-  "gf": 31,
-  "ga": 23,
+  "mp": 18,
+  "gf": 33,
+  "ga": 28,
   "ligue": "Premier League"
  },
  "Newcastle": {
-  "mp": 17,
-  "gf": 26,
-  "ga": 23,
+  "mp": 18,
+  "gf": 28,
+  "ga": 25,
   "ligue": "Premier League"
  },
  "Liverpool": {
-  "mp": 19,
-  "gf": 25,
-  "ga": 19,
+  "mp": 20,
+  "gf": 30,
+  "ga": 21,
   "ligue": "Premier League"
  },
  "Fulham": {
-  "mp": 17,
-  "gf": 15,
-  "ga": 27,
+  "mp": 18,
+  "gf": 16,
+  "ga": 29,
   "ligue": "Premier League"
  },
  "Chelsea": {
-  "mp": 17,
-  "gf": 33,
+  "mp": 18,
+  "gf": 37,
   "ga": 30,
   "ligue": "Premier League"
  },
@@ -684,9 +684,9 @@
   "ligue": "Eredivisie"
  },
  "Estoril Praia": {
-  "mp": 14,
-  "gf": 9,
-  "ga": 26,
+  "mp": 15,
+  "gf": 10,
+  "ga": 27,
   "ligue": "Primeira Liga"
  },
  "Famalicão": {
@@ -738,9 +738,9 @@
   "ligue": "Primeira Liga"
  },
  "Alverca": {
-  "mp": 15,
-  "gf": 21,
-  "ga": 21,
+  "mp": 16,
+  "gf": 22,
+  "ga": 22,
   "ligue": "Primeira Liga"
  },
  "Moreirense": {
